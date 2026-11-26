@@ -18,14 +18,15 @@
   
 　![alt text](https://64.media.tumblr.com/93f96f04d0bc95ccf818a69f7c79db7c/609bbd0b239fa74d-5b/s75x75_c1/3bdcbb5d6c7cab12866c23eca865d1b5c1f3ecf8.gifv)﹒◡◡◡　[@Ponytowns-rewards](https://github.com/Ponytowns-rewards) - $\color{#ff0000}\textsf{Pt's Sunday}$  🪫　![alt text](https://64.media.tumblr.com/b2a3cd4e392179a7f7f9314fa7beb281/b4e140abb315b8d8-42/s75x75_c1/47fcb18324a385d6c239a46f388c25efc9549767.gif)
 　　　　
-                   ![alt text](https://64.media.tumblr.com/969b7df86978f240526d9c78dcc8ad26/3d70e5f3370018ea-ce/s75x75_c1/734c616553ecb94195b6930b0def7b48d845ea56.webp)﹒◡◡◡　[@pony-town-nominations](https://github.com/pony-town-nominations) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv)
+                   ![alt text](https://64.media.tumblr.com/969b7df86978f240526d9c78dcc8ad26/3d70e5f3370018ea-ce/s75x75_c1/734c616553ecb94195b6930b0def7b48d845ea56.webp)﹒◡◡◡　[@pony-town-nominations](https://github.com/pony-town-nominations) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv) </br>
+                    ![alt text](https://64.media.tumblr.com/ffc32a86c65d3e28cb8e09f680570f07/0267cbb62ed7e3e6-8c/s75x75_c1/266903b2fac013323a9e17fc5a2ff7e4faa2a9e0.gifv)﹒◡◡◡　[@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - $\color{#ff0000}\textsf{Sunday's Fan}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv)
   </details>
 </div>
 
                                
 ![alt text](https://64.media.tumblr.com/ecdc2419fd5e8a2604dfc77bc5a8508b/1e7d94793605e8d1-0e/s2048x3072/adc6fc3b2274f3254d735e3c3130d972dd7853ee.pnj)
 　　　　　　　　　　　　　　　　　　　　　　　
-　　　　　　　　　　　　　　　　　　　　　　　                                 　　　　　　　　　　　　　　　　　　　　　　　                             　　　　　　　　　　　　　　　　　　　　　　　                                 　　　　　　　　　　　　　　　　　　　　　　　                               　　　　　　　　　　　　　　　　　　　　　　　                               
+　　　　　　　　　　　　　　　　　　　　　　                                 　　　　　　　　　　　　　　　　　　　　　　　                             　　　　　　　　　　　　　　　　　　　　　　　                                 　　　　　　　　　　　　　　　　　　　　　　　                               　　　　　　　　　　　　　　　　　　　　　　　                               
 
 <!--
 **vitalityz/vitalityz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
