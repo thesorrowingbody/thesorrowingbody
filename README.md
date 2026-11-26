@@ -17,7 +17,7 @@
 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<summary>$\color{#ff0000}\textsf{my nominations!}$</summary>
   
 　![alt text](https://64.media.tumblr.com/93f96f04d0bc95ccf818a69f7c79db7c/609bbd0b239fa74d-5b/s75x75_c1/3bdcbb5d6c7cab12866c23eca865d1b5c1f3ecf8.gifv)﹒◡◡◡　[@Ponytowns-rewards](https://github.com/Ponytowns-rewards) - $\color{#ff0000}\textsf{Pt's Sunday}$  🪫　![alt text](https://64.media.tumblr.com/b2a3cd4e392179a7f7f9314fa7beb281/b4e140abb315b8d8-42/s75x75_c1/47fcb18324a385d6c239a46f388c25efc9549767.gif)
-　![alt text](https://64.media.tumblr.com/969b7df86978f240526d9c78dcc8ad26/3d70e5f3370018ea-ce/s75x75_c1/734c616553ecb94195b6930b0def7b48d845ea56.webp)﹒◡◡◡　[@pony-town-nominations](https://github.com/pony-town-nominations) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv)
+　　　　![alt text](https://64.media.tumblr.com/969b7df86978f240526d9c78dcc8ad26/3d70e5f3370018ea-ce/s75x75_c1/734c616553ecb94195b6930b0def7b48d845ea56.webp)﹒◡◡◡　[@pony-town-nominations](https://github.com/pony-town-nominations) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv)
   </details>
   </div>
 
