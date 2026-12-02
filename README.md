@@ -20,8 +20,11 @@
 　　　　
                    ![alt text](https://64.media.tumblr.com/969b7df86978f240526d9c78dcc8ad26/3d70e5f3370018ea-ce/s75x75_c1/734c616553ecb94195b6930b0def7b48d845ea56.webp)﹒◡◡◡　[@pony-town-nominations](https://github.com/pony-town-nominations) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/6c20e7b910dfdfe554bdc6f3ac970809/da5d9d402613c6dc-b1/s75x75_c1/9320a8989f8fb0a7bd562e19932e6479ffd49c54.gifv) </br>
 
-![alt text](https://64.media.tumblr.com/ffc32a86c65d3e28cb8e09f680570f07/0267cbb62ed7e3e6-8c/s75x75_c1/266903b2fac013323a9e17fc5a2ff7e4faa2a9e0.gifv)﹒◡◡◡　[@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - $\color{#ff0000}\textsf{Sunday's Fan}$  ![alt text](https://64.media.tumblr.com/103e73d85e63afe1d9f2a6365f618089/0267cbb62ed7e3e6-5b/s75x75_c1/348b00ba20e15b7f7aaeb6043e40de8d6a939b74.gifv)              
-          ![alt text](https://64.media.tumblr.com/1543039fba19ec94612ede0fd6217e08/5f167d2b1c3fcbf7-10/s75x75_c1/ba9196b9516f9b37f2a682ff040f1ad0e8e4375a.gifv)﹒◡◡◡　[@pt-everypony](https://github.com/pt-everypony) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/df90270649a335af462dc537ad104e7a/b55b2416bafcc208-64/s75x75_c1/72e7d5dd991e6c78105d529db14a4dceac853c0f.webp) </br>
+![alt text](https://64.media.tumblr.com/ffc32a86c65d3e28cb8e09f680570f07/0267cbb62ed7e3e6-8c/s75x75_c1/266903b2fac013323a9e17fc5a2ff7e4faa2a9e0.gifv)﹒◡◡◡　[@pt-hall-of-fans](https://github.com/pt-hall-of-fans) - $\color{#ff0000}\textsf{Sunday's Fan}$  　![alt text](https://64.media.tumblr.com/103e73d85e63afe1d9f2a6365f618089/0267cbb62ed7e3e6-5b/s75x75_c1/348b00ba20e15b7f7aaeb6043e40de8d6a939b74.gifv)
+　　　　
+                   ![alt text](https://64.media.tumblr.com/1543039fba19ec94612ede0fd6217e08/5f167d2b1c3fcbf7-10/s75x75_c1/ba9196b9516f9b37f2a682ff040f1ad0e8e4375a.gifv)﹒◡◡◡　[@pt-everypony](https://github.com/pt-everypony) - $\color{#ff0000}\textsf{Pt's Sunday}$  ![alt text](https://64.media.tumblr.com/df90270649a335af462dc537ad104e7a/b55b2416bafcc208-64/s75x75_c1/72e7d5dd991e6c78105d529db14a4dceac853c0f.webp) </br>
+                   
+
   </details>
 </div>
 
